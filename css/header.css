@@ -1,0 +1,32 @@
+header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.headerdiv,
+.scorebox {
+  height: 4vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  border: 2px solid #8f8277;
+  border-radius: 10px;
+  padding: 1%;
+  margin: 1%;
+  
+}
+
+
+.headerdiv {
+    width: 80%;
+}
+
+.scorebox {
+    width: 20%;
+}
+.app-name {
+    font-size: 3rem;
+    text-align: center;
+}
