@@ -1,5 +1,13 @@
+.instructions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 18px;
+}
+
+
+
 .card {
-    width: 100%;
     background-color: aliceblue;
     display: flex;
     flex-direction: column;

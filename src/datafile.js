@@ -148,156 +148,158 @@ let questions = [
         ques: 'Who was the first person to land on the moon?', 
         options: ["Buzz Aldrin", "Neil Armstrong", "Yuri Gagarin", "Michael Collins"], 
         ans: 'Neil Armstrong'
-    },
-    {
-        id: 25,
-        ques: 'Which is the smallest country in the world?', 
-        options: ["Monaco", "Vatican City", "Malta", "Nauru"], 
-        ans: 'Vatican City'
-    },
-    {
-        id: 26,
-        ques: 'What is the capital of Australia?', 
-        options: ["Sydney", "Canberra", "Melbourne", "Perth"], 
-        ans: 'Canberra'
-    },
-    {
-        id: 27,
-        ques: 'What is the highest mountain peak in the world?', 
-        options: ["K2", "The Mount Everest", "Kangchenjunga", "Lhotse"], 
-        ans: 'The Mount Everest'
-    },
-    {
-        id: 28,
-        ques: 'Which Indian state is known as the land of five rivers?', 
-        options: ["Haryana", "Punjab", "Gujarat", "Rajasthan"], 
-        ans: 'Punjab'
-    },
-    {
-        id: 29,
-        ques: 'Which means the largest continent in the world?', 
-        options: ["Africa", "Asia", "Europe", "North America"], 
-        ans: 'Asia'
-    },
-    {
-        id: 30,
-        ques: 'What is the name of India’s latest lunar exploration mission?', 
-        options: ["Chandrayan – 2", "Chandrayan – 3", "Mangalyaan", "Aditya-L1"], 
-        ans: 'Chandrayan – 3'
-    },
-    {
-        id: 31,
-        ques: 'What is the name of the operation launched by India to bring back its citizens from Sudan during the conflict?', 
-        options: ["Operation Ganga", "Operation Kaveri", "Operation Devi Shakti", "Operation Dost"], 
-        ans: 'Operation Kaveri'
-    },
-    {
-        id: 32,
-        ques: 'What is the name of the new parliament building inaugurated in India?', 
-        options: ["Sansad Bhawan", "Central Vista", "India House", "Rajpath"], 
-        ans: 'Central Vista'
-    },
-    {
-        id: 33,
-        ques: 'Which country recently joined the BRICS alliance in its expansion?', 
-        options: ["Argentina", "Egypt, Ethiopia, Iran, UAE, and Saudi Arabia", "Turkey", "Mexico"], 
-        ans: 'Egypt, Ethiopia, Iran, UAE, and Saudi Arabia'
-    },
-    {
-        id: 34,
-        ques: 'Who won the 2025 ICC Champions trophy?', 
-        options: ["Australia", "India", "Pakistan", "South Africa"], 
-        ans: 'India'
-    },
-    {
-        id: 35,
-        ques: 'Who won the Prague Chess Masters 2025?', 
-        options: ["R. Praggnanandhaa", "Grandmaster Aravind Chithambaram", "Gukesh D", "Magnus Carlsen"], 
-        ans: 'Grandmaster Aravind Chithambaram'
-    },
-    {
-        id: 36,
-        ques: 'Which state is hosting the Women’s Kabaddi World Cup in 2025?', 
-        options: ["Punjab", "Bihar", "Haryana", "Maharashtra"], 
-        ans: 'Bihar'
-    },
-    {
-        id: 37,
-        ques: 'Which country will host the International Shooting Sport Federation, Junior World Cup 2025?', 
-        options: ["USA", "India", "Germany", "China"], 
-        ans: 'India'
-    },
-    {
-        id: 38,
-        ques: 'Who won the Asian Snooker Championship 2025?', 
-        options: ["Pankaj Advani", "Aditya Mehta", "Yasin Merchant", "Geet Sethi"], 
-        ans: 'Pankaj Advani'
-    },
-    {
-        id: 39,
-        ques: 'Which country is to host the World Boxing Cup Final 2025?', 
-        options: ["USA", "India", "Russia", "UK"], 
-        ans: 'India'
-    },
-    {
-        id: 40,
-        ques: 'What is the only mammal that cannot jump?', 
-        options: ["Elephant", "Hippo", "Rhino", "Giraffe"], 
-        ans: 'Elephant'
-    },
-    {
-        id: 41,
-        ques: 'What is the smell of old books caused by?', 
-        options: ["Ink oxidation", "The chemical breakdown of compounds in the paper.", "Dust buildup", "Mold"], 
-        ans: 'The chemical breakdown of compounds in the paper.'
-    },
-    {
-        id: 42,
-        ques: 'What is the name of the part of a shoelace tip that prevents it from fraying?', 
-        options: ["Plastic wrap", "Aglet", "Eyelet", "Hook"], 
-        ans: 'Aglet'
-    },
-    {
-        id: 43,
-        ques: 'What is the only letter in the English alphabet not used in any US state name?', 
-        options: ["X", "Q", "Z", "J"], 
-        ans: 'Q'
-    },
-    {
-        id: 44,
-        ques: 'What do honey bees do to communicate with a food source?', 
-        options: ["They sing", "They perform a waggle dance.", "They jump", "They buzz loudly"], 
-        ans: 'They perform a waggle dance.'
-    },
-    {
-        id: 45,
-        ques: 'What is the only even prime number?', 
-        options: ["0", "2", "4", "6"], 
-        ans: '2'
-    },
-    {
-        id: 46,
-        ques: 'What is the only continent where penguins are not found in the wild?', 
-        options: ["Africa", "The Arctic", "Australia", "South America"], 
-        ans: 'The Arctic'
-    },
-    {
-        id: 47,
-        ques: 'What is the name of the cloudiest planet in our solar system?', 
-        options: ["Mars", "Venus", "Neptune", "Uranus"], 
-        ans: 'Venus'
-    },
-    {
-        id: 48,
-        ques: 'What is the longest word in the English language that does not repeat any letters?', 
-        options: ["Incomprehensible", "Uncopyrightable", "Subdermatoglyphic", "Alphabetical"], 
-        ans: 'Uncopyrightable'
-    },
-    {
-        id: 49,
-        ques: 'What is the loudest animal on Earth?', 
-        options: ["Blue Whale", "Sperm Whale", "Lion", "Elephant"], 
-        ans: 'Sperm Whale'
     }
+    
+    // {
+    //     id: 25,
+    //     ques: 'Which is the smallest country in the world?', 
+    //     options: ["Monaco", "Vatican City", "Malta", "Nauru"], 
+    //     ans: 'Vatican City'
+    // }
+    // ,
+    // {
+    //     id: 26,
+    //     ques: 'What is the capital of Australia?', 
+    //     options: ["Sydney", "Canberra", "Melbourne", "Perth"], 
+    //     ans: 'Canberra'
+    // },
+    // {
+    //     id: 27,
+    //     ques: 'What is the highest mountain peak in the world?', 
+    //     options: ["K2", "The Mount Everest", "Kangchenjunga", "Lhotse"], 
+    //     ans: 'The Mount Everest'
+    // },
+    // {
+    //     id: 28,
+    //     ques: 'Which Indian state is known as the land of five rivers?', 
+    //     options: ["Haryana", "Punjab", "Gujarat", "Rajasthan"], 
+    //     ans: 'Punjab'
+    // },
+    // {
+    //     id: 29,
+    //     ques: 'Which means the largest continent in the world?', 
+    //     options: ["Africa", "Asia", "Europe", "North America"], 
+    //     ans: 'Asia'
+    // },
+    // {
+    //     id: 30,
+    //     ques: 'What is the name of India’s latest lunar exploration mission?', 
+    //     options: ["Chandrayan – 2", "Chandrayan – 3", "Mangalyaan", "Aditya-L1"], 
+    //     ans: 'Chandrayan – 3'
+    // },
+    // {
+    //     id: 31,
+    //     ques: 'What is the name of the operation launched by India to bring back its citizens from Sudan during the conflict?', 
+    //     options: ["Operation Ganga", "Operation Kaveri", "Operation Devi Shakti", "Operation Dost"], 
+    //     ans: 'Operation Kaveri'
+    // },
+    // {
+    //     id: 32,
+    //     ques: 'What is the name of the new parliament building inaugurated in India?', 
+    //     options: ["Sansad Bhawan", "Central Vista", "India House", "Rajpath"], 
+    //     ans: 'Central Vista'
+    // },
+    // {
+    //     id: 33,
+    //     ques: 'Which country recently joined the BRICS alliance in its expansion?', 
+    //     options: ["Argentina", "Egypt, Ethiopia, Iran, UAE, and Saudi Arabia", "Turkey", "Mexico"], 
+    //     ans: 'Egypt, Ethiopia, Iran, UAE, and Saudi Arabia'
+    // },
+    // {
+    //     id: 34,
+    //     ques: 'Who won the 2025 ICC Champions trophy?', 
+    //     options: ["Australia", "India", "Pakistan", "South Africa"], 
+    //     ans: 'India'
+    // },
+    // {
+    //     id: 35,
+    //     ques: 'Who won the Prague Chess Masters 2025?', 
+    //     options: ["R. Praggnanandhaa", "Grandmaster Aravind Chithambaram", "Gukesh D", "Magnus Carlsen"], 
+    //     ans: 'Grandmaster Aravind Chithambaram'
+    // },
+    // {
+    //     id: 36,
+    //     ques: 'Which state is hosting the Women’s Kabaddi World Cup in 2025?', 
+    //     options: ["Punjab", "Bihar", "Haryana", "Maharashtra"], 
+    //     ans: 'Bihar'
+    // },
+    // {
+    //     id: 37,
+    //     ques: 'Which country will host the International Shooting Sport Federation, Junior World Cup 2025?', 
+    //     options: ["USA", "India", "Germany", "China"], 
+    //     ans: 'India'
+    // },
+    // {
+    //     id: 38,
+    //     ques: 'Who won the Asian Snooker Championship 2025?', 
+    //     options: ["Pankaj Advani", "Aditya Mehta", "Yasin Merchant", "Geet Sethi"], 
+    //     ans: 'Pankaj Advani'
+    // },
+    // {
+    //     id: 39,
+    //     ques: 'Which country is to host the World Boxing Cup Final 2025?', 
+    //     options: ["USA", "India", "Russia", "UK"], 
+    //     ans: 'India'
+    // },
+    // {
+    //     id: 40,
+    //     ques: 'What is the only mammal that cannot jump?', 
+    //     options: ["Elephant", "Hippo", "Rhino", "Giraffe"], 
+    //     ans: 'Elephant'
+    // },
+    // {
+    //     id: 41,
+    //     ques: 'What is the smell of old books caused by?', 
+    //     options: ["Ink oxidation", "The chemical breakdown of compounds in the paper.", "Dust buildup", "Mold"], 
+    //     ans: 'The chemical breakdown of compounds in the paper.'
+    // },
+    // {
+    //     id: 42,
+    //     ques: 'What is the name of the part of a shoelace tip that prevents it from fraying?', 
+    //     options: ["Plastic wrap", "Aglet", "Eyelet", "Hook"], 
+    //     ans: 'Aglet'
+    // },
+    // {
+    //     id: 43,
+    //     ques: 'What is the only letter in the English alphabet not used in any US state name?', 
+    //     options: ["X", "Q", "Z", "J"], 
+    //     ans: 'Q'
+    // },
+    // {
+    //     id: 44,
+    //     ques: 'What do honey bees do to communicate with a food source?', 
+    //     options: ["They sing", "They perform a waggle dance.", "They jump", "They buzz loudly"], 
+    //     ans: 'They perform a waggle dance.'
+    // },
+    // {
+    //     id: 45,
+    //     ques: 'What is the only even prime number?', 
+    //     options: ["0", "2", "4", "6"], 
+    //     ans: '2'
+    // },
+    // {
+    //     id: 46,
+    //     ques: 'What is the only continent where penguins are not found in the wild?', 
+    //     options: ["Africa", "The Arctic", "Australia", "South America"], 
+    //     ans: 'The Arctic'
+    // },
+    // {
+    //     id: 47,
+    //     ques: 'What is the name of the cloudiest planet in our solar system?', 
+    //     options: ["Mars", "Venus", "Neptune", "Uranus"], 
+    //     ans: 'Venus'
+    // },
+    // {
+    //     id: 48,
+    //     ques: 'What is the longest word in the English language that does not repeat any letters?', 
+    //     options: ["Incomprehensible", "Uncopyrightable", "Subdermatoglyphic", "Alphabetical"], 
+    //     ans: 'Uncopyrightable'
+    // },
+    // {
+    //     id: 49,
+    //     ques: 'What is the loudest animal on Earth?', 
+    //     options: ["Blue Whale", "Sperm Whale", "Lion", "Elephant"], 
+    //     ans: 'Sperm Whale'
+    // }
 ];
 export default questions

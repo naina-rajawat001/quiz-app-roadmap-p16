@@ -20,11 +20,19 @@ header {
 
 
 .headerdiv {
-    width: 80%;
+    width: 90%;
+}
+.headerdiv .progress {
+    width: 90%;
+}
+
+.headerdiv p {
+    min-width: 60px;
+    margin-right: 10px; 
 }
 
 .scorebox {
-    width: 20%;
+    width: 10%;
 }
 .app-name {
     font-size: 3rem;
