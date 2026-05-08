@@ -8,12 +8,10 @@ export default function Card() {
 
 
     const {start, isStart, i} = useContext(UserContext)
-    const [userAns , setUserAns] = useState()
+    const [userAns , setUserAns] = useState("")
     
-    function detectUserAns(inputVal) {
-        let input = inputVal
-        setUserAns(input)
-        console.log(userAns)
+    const detectUserAns = (event) => {
+        setUserAns(event.target.value)
     }
 
    
@@ -22,8 +20,8 @@ export default function Card() {
 
         return (
             <div className='option' key={el}>
-                <label>{el}</label>
-                <input type='radio' value={el} name="radio" onClick={()=>{detectUserAns(el)}}/>
+                <label htmlFor={el}>{el}</label>
+                <input id={el}  type='radio' value={el} name="radio" checked= {userAns === el} onChange={detectUserAns}/>
             </div>
         )
         
@@ -38,7 +36,7 @@ export default function Card() {
                     {option}
                 </form>
             </section>
-            <Footer />
+            <Footer selectesAns = {userAns}/>
         </>
       
         :
