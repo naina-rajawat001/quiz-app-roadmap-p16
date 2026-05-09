@@ -7,25 +7,18 @@ import Footer from '../components/footer'
 export default function Card() {
 
 
-    const {start, isStart, i} = useContext(UserContext)
-    const [userAns , setUserAns] = useState("")
+    const {start,i, userAns, isSubmit, disable , isStart, next, previous, detectUserAns, handleSubmit} = useContext(UserContext)
     
-    const detectUserAns = (event) => {
-        setUserAns(event.target.value)
-    }
-
-   
     const option = questions[i].options.map((el) => {
         
-
         return (
             <div className='option' key={el}>
                 <label htmlFor={el}>{el}</label>
-                <input id={el}  type='radio' value={el} name="radio" checked= {userAns === el} onChange={detectUserAns}/>
+                <input id={el}  type='radio' disabled={disable} value={el} name="radio" checked= {userAns === el} onChange={detectUserAns}/>
             </div>
         )
         
-})
+    })
 
     return (
         start == true ? 
@@ -36,7 +29,7 @@ export default function Card() {
                     {option}
                 </form>
             </section>
-            <Footer selectesAns = {userAns}/>
+            <Footer/>
         </>
       
         :

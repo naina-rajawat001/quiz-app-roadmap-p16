@@ -21,7 +21,7 @@ let questions = [
         id: 3,
         ques: 'What is the largest ocean in the world?', 
         options: ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"], 
-        ans: 'The Pacific Ocean'
+        ans: 'Pacific Ocean'
     },
     {
         id: 4,

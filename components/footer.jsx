@@ -3,20 +3,17 @@ import { UserContext } from '../src/App.jsx'
 import '../css/footer.css'
 
 
-export default function Footer({selectesAns}) {
+export default function Footer() {
     
-    const { start, isStart, next, previous, i } = useContext(UserContext)
-    const handleClick = (event) => {
-        console.log(selectesAns)
-    }
-  
+    const { start,i, userAns, isSubmit, disable , isStart, next, previous, detectUserAns, handleSubmit} = useContext(UserContext)
+
 
     return (
         start == true
         ? 
         <footer className='footer'>
             <button onClick={previous}><i className="fa-solid fa-angle-left"></i> Previous</button>
-            <button onClick={handleClick}>Submit</button>
+            <button onClick={handleSubmit} disabled= {disable}>Submit</button>
             <button onClick={next}>Next<i className="fa-solid fa-angle-right"></i></button>
         </footer>
         :
