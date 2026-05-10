@@ -5,20 +5,20 @@ import '../css/footer.css'
 
 export default function Footer() {
     
-    const { start,i, userAns, isSubmit, disable , isStart, next, previous, detectUserAns, handleSubmit} = useContext(UserContext)
+    const { start,i, handleStart, previousbtn , previous, next} = useContext(UserContext)
 
 
     return (
         start == true
         ? 
         <footer className='footer'>
-            <button onClick={previous}><i className="fa-solid fa-angle-left"></i> Previous</button>
-            <button onClick={handleSubmit} disabled= {disable}>Submit</button>
+            <button ref={previousbtn} onClick={previous}><i className="fa-solid fa-angle-left"></i> Previous</button>
+            <button>Submit</button>
             <button onClick={next}>Next<i className="fa-solid fa-angle-right"></i></button>
         </footer>
         :
         <footer>
-            <button className='start-btn' onClick={isStart}>Start Game</button>
+            <button className='start-btn' onClick={handleStart}>Start Game</button>
         </footer>
        
     )

@@ -6,15 +6,14 @@ import Footer from '../components/footer'
 
 export default function Card() {
 
-
-    const {start,i, userAns, isSubmit, disable , isStart, next, previous, detectUserAns, handleSubmit} = useContext(UserContext)
-    
+    const {start, i } = useContext(UserContext)
+   
     const option = questions[i].options.map((el) => {
         
         return (
             <div className='option' key={el}>
                 <label htmlFor={el}>{el}</label>
-                <input id={el}  type='radio' disabled={disable} value={el} name="radio" checked= {userAns === el} onChange={detectUserAns}/>
+                <input id={el}  type='radio' name="radio" />
             </div>
         )
         

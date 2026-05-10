@@ -4,7 +4,7 @@ import {useState, useContext} from 'react'
 import { UserContext } from '../src/App.jsx'
 
 export default function Header() {
-    const { start, isStart, i , count} = useContext(UserContext)
+    const { start, i } = useContext(UserContext)
 
     const progress = `${(87 / questions.length)*i+1}`
     const progressStyling = {
@@ -28,7 +28,7 @@ export default function Header() {
                     <p> {i+1} of {questions.length}</p>
                 </nav>
                 <div role = "score" className="scorebox">
-                    <p>Score: {count}</p>
+                    <p>Score: 0</p>
                 </div>    
             </header>
             :

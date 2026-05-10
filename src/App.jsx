@@ -1,4 +1,4 @@
-import { useState , useContext, createContext} from 'react'
+import { useState , useContext, createContext, useRef, useEffect} from 'react'
 import './App.css'
 import './index.css'
 import questions from './datafile'
@@ -10,55 +10,29 @@ export const UserContext = createContext()
 
 function App() {
 
-  const [start, setStart] = useState(false)
   const [i, setI] = useState(0)
-  const [userAns , setUserAns] = useState("")
-  const [isSubmit, setSubmit] = useState(false)
-  const [count, setCount] = useState(0)
+  const [start, setStart] = useState(false)
 
-
-  function isStart() {
-    setStart(true)
-    console.log(start)
-  }
-
-
-  function previous() {
-    setI(prevI => (prevI > 0 ? prevI - 1 : 0 ))
-      console.log(i)
+  const previousbtn = useRef()
+    if (i == 0) {
+        previousbtn.disableb = true
+    }
+  
+  function previous() {  
+      setI(prev => (prev > 0 ? prev - 1: 0))
   }
 
   function next() {
-    setSubmit(false)
-    setI(prevI => (prevI < questions.length-1 ? prevI + 1 : questions.length-1 ))
-   
-    console.log(i)
-  }
-    
-    
-  const detectUserAns = (event) => {
-      setUserAns(event.target.value)
+    setI(prev => (prev < questions.length-1 ? prev + 1: questions-1))
   }
 
-  const handleSubmit = (event) => {
-      setSubmit(true)
-      console.log(userAns)
-      const isCorrect = (userAns === questions[i].ans ? true : false) 
-      setCount(prev => (isCorrect ? prev + 1 : prev))
-      console.log(isCorrect)
-      document.getElementById(`${userAns}`).style.backgroundColor = isCorrect? "green" : "red"                                                                                                                                                                        
-      document.getElementById(`${questions[i].ans}`).style.backgroundColor = "green"
-
+  function handleStart () {
+    setStart(true)
   }
-
-    let disable = isSubmit ? true : false
-  
-   
-
 
   return (
     <>
-    <UserContext.Provider value={{start,i, userAns, isSubmit, disable ,count, isStart, next, previous, detectUserAns, handleSubmit}}>
+    <UserContext.Provider value={{i, start, handleStart, previousbtn , previous, next}}>
         <Header />
         <Card />
     </UserContext.Provider>
