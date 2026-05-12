@@ -3,17 +3,20 @@
     flex-direction: column;
     gap: 10px;
     font-size: 18px;
+
 }
 
 
 
 .card {
-    background-color: aliceblue;
+    margin: 2% 0;
+    background-color: #726154;
+    border-radius: 15px;
     display: flex;
     flex-direction: column;
     align-items: center;
     padding: 5%;
-    
+    color: #f1eee4;
 }
 
 
@@ -31,17 +34,25 @@ form {
     display: flex;
     justify-content: space-around;
     align-items: center;
-    background-color: rgb(194, 134, 134);
+    background-color: #9b8473;
     padding: 2%;
     font-size: 20px;
     border-radius: 10px;
+}
+
+.option label {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    
 }
 
 .option input[type="radio"] {
    appearance: none;
    width: 30px;
    height: 30px;
-   background-color: white;
+   background-color: rgb(241, 238, 228);
    border-radius: 50%;
    outline: none;
    border: 2px solid #8f8277;
@@ -49,7 +60,15 @@ form {
 }
 
 .option input[type= "radio"]:checked {
-    background-color: #657868;
-    box-shadow: 0 0 0 2px #657868;
+    background-color: #726154;
+    box-shadow: 0 0 0 2px #726154;
     border: 6px solid white;
+}
+
+.correct {
+    background-color: rgb(100, 148, 100);
+}
+
+.incorrect {
+    background-color: #ca8181;
 }

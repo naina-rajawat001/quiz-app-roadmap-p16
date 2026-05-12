@@ -4,20 +4,18 @@ import {useState, useContext} from 'react'
 import { UserContext } from '../src/App.jsx'
 
 export default function Header() {
-    const { start, i } = useContext(UserContext)
+    const { start, i, count } = useContext(UserContext)
 
     const progress = `${(87 / questions.length)*i+1}`
     const progressStyling = {
         width: `${progress}%`,
         maxWidth: '85%',
-        backgroundColor: "#657868",
+        backgroundColor: "#9b8473",
         borderRadius: "6px",
-        color: "#657868",
+        color: "#9b8473",
         padding: "5px",
 
     }
-    
-
     
     return (
     
@@ -28,7 +26,7 @@ export default function Header() {
                     <p> {i+1} of {questions.length}</p>
                 </nav>
                 <div role = "score" className="scorebox">
-                    <p>Score: 0</p>
+                    <p>Score: {count}</p>
                 </div>    
             </header>
             :

@@ -1,0 +1,29 @@
+.preview {
+    margin: 3% 0;
+}
+
+
+
+.previewques {
+    border: 2px solid black;
+    border-radius: 15px;
+    padding: 10px 20px;
+    margin-bottom: 2%;
+}
+
+.previewques .ans {
+    width: 80%;
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+}
+
+.correct {
+    background-color:#8E977D;
+    border-color: rgb(100, 148, 100);
+}
+
+.wrong {
+    background-color: #FDACAC;
+    border-color: rgb(161, 4, 4);
+}

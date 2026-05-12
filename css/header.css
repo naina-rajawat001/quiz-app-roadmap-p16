@@ -2,6 +2,8 @@ header {
     width: 100%;
     display: flex;
     justify-content: space-between;
+    color: #726154 !important;
+    font-weight: 600;
 }
 
 .headerdiv,
@@ -11,7 +13,7 @@ header {
   justify-content: space-between;
   align-items: center;
   gap: 20px;
-  border: 2px solid #8f8277;
+  border: 2px solid #726154;
   border-radius: 10px;
   padding: 1%;
   margin: 1%;

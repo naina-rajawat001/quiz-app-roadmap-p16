@@ -1,6 +1,6 @@
 .start-btn {
    font-size: 20px;
-   background-color: grey;
+   background-color: #9b8473;
    width: 100%;
    padding: 2%; 
    border-radius: 10px;
@@ -11,18 +11,32 @@
 }
 
 .footer {
+    height: 6vh;
     box-sizing: border-box;
     display: flex;
     justify-content: space-between;
-    background-color: rgba(61, 23, 7, 0.1);
+    align-items: center;
+    border: 2px solid #726154;
     padding: 10px;
     border-radius: 8px;
     width: 100%;
 }
 
 button {
+    
     background-color: transparent;
     border: none;
     outline: none;
     font-size: 18px;
+    color: #726154;
+    font-weight: 500;
+}
+
+button:hover {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+button:disabled {
+    color: #f1eee4;
 }
