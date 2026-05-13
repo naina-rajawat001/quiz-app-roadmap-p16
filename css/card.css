@@ -65,8 +65,8 @@ form {
     border: 6px solid white;
 }
 
-.correct {
-    background-color: rgb(100, 148, 100);
+.right {
+    background-color: rgb(105, 134, 105);
 }
 
 .incorrect {

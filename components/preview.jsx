@@ -5,6 +5,7 @@ import "../css/preview.css"
 
 export default function Preview() {
     const {userAns, count} = useContext(UserContext)
+    const [show, setShow] = useState(false)
 
     const question = questions.map(q => {
         let styleclass = ""
@@ -21,18 +22,29 @@ export default function Preview() {
                 <div key = {q.id} className="ans">
                     
                     <span>Your Ans: {userAns[q.id]}</span>
-                    {styleclass == "wrong" && <span>Original Ans: {q.ans}</span>}
+                    {styleclass == "wrong" && <span>Correct Ans: {q.ans}</span>}
                 </div>
             </div>
         )
+
         
     })
+
+
+    function handleshow() {
+        setShow(prev => (!prev))
+        console.log(show)
+    }
+
+
     return(
         <div className='preview'>
             <h1>Your Score</h1>
             <h2>{count} / {questions.length}</h2>
-            <hr></hr>
-            {question}
+            <button className="start-btn" onClick={handleshow}>Preview question</button>
+           
+            {show ? question : null} 
+           
         </div>
         
     )

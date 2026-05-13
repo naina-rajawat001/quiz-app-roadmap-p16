@@ -40,3 +40,10 @@ button:hover {
 button:disabled {
     color: #f1eee4;
 }
+
+.center {
+    display: flex;
+    justify-content: center;
+    height: 6vh;
+    font-size: 28px;
+}

@@ -23,132 +23,132 @@ let questions = [
         options: ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"], 
         ans: 'Pacific Ocean'
     },
-    {
-        id: 4,
-        ques: 'Who wrote the Indian national anthem?', 
-        options: ["Premchand", "Rabindranath Tagore", "Bankim Chandra", "Kalidas"], 
-        ans: 'Rabindranath Tagore'
-    },
-    {
-        id: 5,
-        ques: 'Who invented the telephone?', 
-        options: ["Newton", "Alexander Graham Bell", "Edison", "Tesla"], 
-        ans: 'Alexander Graham Bell'
-    },
-    {
-        id: 6,
-        ques: 'Which festival is known as the Festival of Lights?', 
-        options: ["Holi", "Diwali", "Eid", "Christmas"], 
-        ans: 'Diwali'
-    },
-    {
-        id: 7,
-        ques: 'Who is known as the missile man of India?', 
-        options: ["C.V. Raman", "Dr. APJ Abdul Kalam", "Homi Bhabha", "Vikram Sarabhai"], 
-        ans: 'Dr. APJ Abdul Kalam'
-    },
-    {
-        id: 8,
-        ques: 'What is the largest desert in the world?', 
-        options: ["Gobi", "The Sahara desert", "Thar", "Kalahari"], 
-        ans: 'The Sahara desert'
-    },
-    {
-        id: 9,
-        ques: 'Which gas do plants take in for photosynthesis?', 
-        options: ["Oxygen", "Carbon dioxide", "Nitrogen", "Hydrogen"], 
-        ans: 'Carbon dioxide'
-    },
-    {
-        id: 10,
-        ques: 'What is the chemical symbol of water?', 
-        options: ["CO2", "H2O", "O2", "NaCl"], 
-        ans: 'H2O'
-    },
-    {
-        id: 11,
-        ques: 'Who invented light?', 
-        options: ["Tesla", "Thomas Edison", "Einstein", "Faraday"], 
-        ans: 'Thomas Edison'
-    },
-    {
-        id: 12,
-        ques: 'What is the hardest natural substance on Earth?', 
-        options: ["Gold", "The Diamond", "Iron", "Graphite"], 
-        ans: 'The Diamond'
-    },
-    {
-        id: 13,
-        ques: 'Which part of the human body produces insulin?', 
-        options: ["Liver", "Pancreas", "Kidney", "Heart"], 
-        ans: 'Pancreas'
-    },
-    {
-        id: 14,
-        ques: 'Which element is used in making batteries?', 
-        options: ["Lithium", "Lead", "Copper", "Zinc"], 
-        ans: 'Lithium'
-    },
-    {
-        id: 15,
-        ques: 'Who is known as the father of computers?', 
-        options: ["Bill Gates", "Charles Babbage", "Alan Turing", "Steve Jobs"], 
-        ans: 'Charles Babbage'
-    },
-    {
-        id: 16,
-        ques: 'What is the PowerHouse of a cell?', 
-        options: ["Nucleus", "Mitochondria", "Ribosome", "Golgi Body"], 
-        ans: 'Mitochondria'
-    },
-    {
-        id: 17,
-        ques: 'Which metal is liquid at room temperature?', 
-        options: ["Mercury", "Gallium", "Bromine", "Iron"], 
-        ans: 'Mercury'
-    },
-    {
-        id: 18,
-        ques: 'Who discovered penicillin?', 
-        options: ["Alexandra Fleming", "Louis Pasteur", "Marie Curie", "Edward Jenner"], 
-        ans: 'Alexandra Fleming'
-    },
-    {
-        id: 19,
-        ques: 'What is the speed of light?', 
-        options: ["300,000 km/s", "150,000 km/s", "Approximately 299, 792 km per second", "199,000 km/s"], 
-        ans: 'Approximately 299, 792 km per second'
-    },
-    {
-        id: 20,
-        ques: 'Who was the first president of India?', 
-        options: ["Jawaharlal Nehru", "Dr. Rajendra Prasad", "Sardar Patel", "Abul Kalam Azad"], 
-        ans: 'Dr. Rajendra Prasad'
-    },  
-    {
-        id: 21,
-        ques: 'Who was the founder of the Mughal Empire in India?', 
-        options: ["Akbar", "Babur", "Humayun", "Sher Shah"], 
-        ans: 'Babur'
-    },
-    {
-        id: 22,
-        ques: 'Which civilization is known as the oldest in the world?', 
-        options: ["Egyptian", "Mesopotamian", "Indus Valley", "Chinese"], 
-        ans: 'Mesopotamian'
-    },
-    {
-        id: 23,
-        ques: 'What was the capital of the British Indian Empire before Delhi?', 
-        options: ["Mumbai", "Kolkata", "Madras", "Surat"], 
-        ans: 'Kolkata'
-    },
-    {
-        id: 24,
-        ques: 'Who was the first person to land on the moon?', 
-        options: ["Buzz Aldrin", "Neil Armstrong", "Yuri Gagarin", "Michael Collins"], 
-        ans: 'Neil Armstrong'
-    }
+    // {
+    //     id: 4,
+    //     ques: 'Who wrote the Indian national anthem?', 
+    //     options: ["Premchand", "Rabindranath Tagore", "Bankim Chandra", "Kalidas"], 
+    //     ans: 'Rabindranath Tagore'
+    // },
+    // {
+    //     id: 5,
+    //     ques: 'Who invented the telephone?', 
+    //     options: ["Newton", "Alexander Graham Bell", "Edison", "Tesla"], 
+    //     ans: 'Alexander Graham Bell'
+    // },
+    // {
+    //     id: 6,
+    //     ques: 'Which festival is known as the Festival of Lights?', 
+    //     options: ["Holi", "Diwali", "Eid", "Christmas"], 
+    //     ans: 'Diwali'
+    // },
+    // {
+    //     id: 7,
+    //     ques: 'Who is known as the missile man of India?', 
+    //     options: ["C.V. Raman", "Dr. APJ Abdul Kalam", "Homi Bhabha", "Vikram Sarabhai"], 
+    //     ans: 'Dr. APJ Abdul Kalam'
+    // },
+    // {
+    //     id: 8,
+    //     ques: 'What is the largest desert in the world?', 
+    //     options: ["Gobi", "The Sahara desert", "Thar", "Kalahari"], 
+    //     ans: 'The Sahara desert'
+    // },
+    // {
+    //     id: 9,
+    //     ques: 'Which gas do plants take in for photosynthesis?', 
+    //     options: ["Oxygen", "Carbon dioxide", "Nitrogen", "Hydrogen"], 
+    //     ans: 'Carbon dioxide'
+    // },
+    // {
+    //     id: 10,
+    //     ques: 'What is the chemical symbol of water?', 
+    //     options: ["CO2", "H2O", "O2", "NaCl"], 
+    //     ans: 'H2O'
+    // },
+    // {
+    //     id: 11,
+    //     ques: 'Who invented light?', 
+    //     options: ["Tesla", "Thomas Edison", "Einstein", "Faraday"], 
+    //     ans: 'Thomas Edison'
+    // },
+    // {
+    //     id: 12,
+    //     ques: 'What is the hardest natural substance on Earth?', 
+    //     options: ["Gold", "The Diamond", "Iron", "Graphite"], 
+    //     ans: 'The Diamond'
+    // },
+    // {
+    //     id: 13,
+    //     ques: 'Which part of the human body produces insulin?', 
+    //     options: ["Liver", "Pancreas", "Kidney", "Heart"], 
+    //     ans: 'Pancreas'
+    // },
+    // {
+    //     id: 14,
+    //     ques: 'Which element is used in making batteries?', 
+    //     options: ["Lithium", "Lead", "Copper", "Zinc"], 
+    //     ans: 'Lithium'
+    // },
+    // {
+    //     id: 15,
+    //     ques: 'Who is known as the father of computers?', 
+    //     options: ["Bill Gates", "Charles Babbage", "Alan Turing", "Steve Jobs"], 
+    //     ans: 'Charles Babbage'
+    // },
+    // {
+    //     id: 16,
+    //     ques: 'What is the PowerHouse of a cell?', 
+    //     options: ["Nucleus", "Mitochondria", "Ribosome", "Golgi Body"], 
+    //     ans: 'Mitochondria'
+    // },
+    // {
+    //     id: 17,
+    //     ques: 'Which metal is liquid at room temperature?', 
+    //     options: ["Mercury", "Gallium", "Bromine", "Iron"], 
+    //     ans: 'Mercury'
+    // },
+    // {
+    //     id: 18,
+    //     ques: 'Who discovered penicillin?', 
+    //     options: ["Alexandra Fleming", "Louis Pasteur", "Marie Curie", "Edward Jenner"], 
+    //     ans: 'Alexandra Fleming'
+    // },
+    // {
+    //     id: 19,
+    //     ques: 'What is the speed of light?', 
+    //     options: ["300,000 km/s", "150,000 km/s", "Approximately 299, 792 km per second", "199,000 km/s"], 
+    //     ans: 'Approximately 299, 792 km per second'
+    // },
+    // {
+    //     id: 20,
+    //     ques: 'Who was the first president of India?', 
+    //     options: ["Jawaharlal Nehru", "Dr. Rajendra Prasad", "Sardar Patel", "Abul Kalam Azad"], 
+    //     ans: 'Dr. Rajendra Prasad'
+    // },  
+    // {
+    //     id: 21,
+    //     ques: 'Who was the founder of the Mughal Empire in India?', 
+    //     options: ["Akbar", "Babur", "Humayun", "Sher Shah"], 
+    //     ans: 'Babur'
+    // },
+    // {
+    //     id: 22,
+    //     ques: 'Which civilization is known as the oldest in the world?', 
+    //     options: ["Egyptian", "Mesopotamian", "Indus Valley", "Chinese"], 
+    //     ans: 'Mesopotamian'
+    // },
+    // {
+    //     id: 23,
+    //     ques: 'What was the capital of the British Indian Empire before Delhi?', 
+    //     options: ["Mumbai", "Kolkata", "Madras", "Surat"], 
+    //     ans: 'Kolkata'
+    // },
+    // {
+    //     id: 24,
+    //     ques: 'Who was the first person to land on the moon?', 
+    //     options: ["Buzz Aldrin", "Neil Armstrong", "Yuri Gagarin", "Michael Collins"], 
+    //     ans: 'Neil Armstrong'
+    // }
     
     // {
     //     id: 25,

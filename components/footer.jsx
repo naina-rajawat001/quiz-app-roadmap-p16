@@ -13,8 +13,8 @@ export default function Footer() {
     return (
         submittedQues.includes(questions.length-1) ? 
         <>
-            <footer>
-                <button className='start-btn' onClick={handleStartAgain}>Start again</button>
+            <footer className='footer center'>
+                <button  onClick={handleStartAgain}>Start again</button>
             </footer>
         </>
         :
@@ -26,8 +26,8 @@ export default function Footer() {
                     <button ref={nextbtn} onClick={next} disabled = {!submittedQues.includes(i) || i == questions.length-1}>Next<i className="fa-solid fa-angle-right"></i></button>
                 </footer>)
                 :
-                (<footer>
-                    <button className='start-btn' onClick={handleStart}>Start Game</button>
+                (<footer className='footer center'>
+                    <button onClick={handleStart}>Start Game</button>
                 </footer>)
             }
         </>

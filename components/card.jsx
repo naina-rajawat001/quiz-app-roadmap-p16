@@ -18,7 +18,7 @@ export default function Card() {
         if (submittedQues.includes(i)){
 
             if(option == questions[i].ans) {
-                statusClass = "correct"
+                statusClass = "right"
             }else if(userAns[i] == option && !isCorrect){
                 statusClass = "incorrect"
             }
